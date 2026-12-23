@@ -1,0 +1,7 @@
+body { background: #f4f8fb; }
+.barra { background: #0b4f6c; }
+.router-link-active { color: #fff !important; font-weight: 700; }
+.titulo { color: #0b4f6c; margin-bottom: 1.5rem; }
+.tarjeta { border: 0; border-top: 5px solid #c2185b; box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+.btn-kantuta { background: #c2185b; color: #fff; }
+.btn-kantuta:hover { background: #95124a; color: #fff; }
